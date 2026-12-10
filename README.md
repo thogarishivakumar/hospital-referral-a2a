@@ -32,8 +32,8 @@ owners, different booking systems and no reason to share a process, a database
 or a codebase. A2A is the protocol for exactly that seam: the only thing that
 travels is a message, and the only thing the caller needs to know is the card.
 
-The other repo in this pair (`hospital-frontdesk-agents`) puts an agent's own
-tools behind MCP. This one leaves tools as plain Python functions on purpose:
+The other repo in this pair ([hospital-frontdesk-agents](https://github.com/thogarishivakumar/hospital-frontdesk-agents)) puts an
+agent's own tools behind MCP. This one leaves tools as plain Python functions on purpose:
 MCP solves agent-to-tool, A2A solves agent-to-agent across a boundary you do not
 control, and mixing them up is a common way to make an architecture diagram
 look busier than the problem.
@@ -172,6 +172,13 @@ referral/
   demo.py            python -m referral.demo
 tests/
 ```
+
+## Related
+
+- [hospital-frontdesk-agents](https://github.com/thogarishivakumar/hospital-frontdesk-agents): one hospital's front desk as an
+  orchestrator plus specialists, with clinic tools behind MCP.
+- [telugu-hospital-voice-agent](https://github.com/thogarishivakumar/telugu-hospital-voice-agent): the voice front door for the same
+  hospital, one agent with plain function tools.
 
 All patient and hospital data in this repository is invented, including both
 hospital names.
